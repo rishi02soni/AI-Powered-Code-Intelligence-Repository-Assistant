@@ -1,0 +1,22 @@
+[
+  {
+    "query": "Where is the database engine and session initialized?",
+    "relevant_paths": ["meridian/db/session.py"]
+  },
+  {
+    "query": "Where does the API define its login route?",
+    "relevant_paths": ["meridian/api/routes/auth.py"]
+  },
+  {
+    "query": "What are the payment idempotency rules?",
+    "relevant_paths": ["meridian/services/payments.py"]
+  },
+  {
+    "query": "How does inventory reservation fail when stock is insufficient?",
+    "relevant_paths": ["meridian/services/inventory.py"]
+  },
+  {
+    "query": "Which function coordinates order placement and payment authorization?",
+    "relevant_paths": ["meridian/services/orders.py"]
+  }
+]

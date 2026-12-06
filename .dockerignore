@@ -1,0 +1,13 @@
+.git
+.env
+backend
+attachments
+frontend/node_modules
+frontend/dist
+frontend/playwright-report
+frontend/test-results
+work
+shared
+scratch
+.cache
+frontend/*.tsbuildinfo
