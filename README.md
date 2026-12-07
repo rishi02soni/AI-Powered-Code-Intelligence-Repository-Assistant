@@ -20,9 +20,12 @@ path.write_text(configuration)
 path.chmod(0o600)
 PY
 docker compose up --build --wait
-```
+``` 
 
-Open http://localhost:3000 and register. The same origin serves the frontend and the API. Compose starts PostgreSQL with pgvector, Redis, the Alembic migration, FastAPI, the indexing worker and Nginx. PostgreSQL data persists in the `pgdata` volume.
+Open 
+```http://localhost:3000
+```
+and register. The same origin serves the frontend and the API. Compose starts PostgreSQL with pgvector, Redis, the Alembic migration, FastAPI, the indexing worker and Nginx. PostgreSQL data persists in the `pgdata` volume.
 
 Set `DEMO_ENABLED=true` in `.env` and rebuild to open an isolated workspace containing Meridian Commerce. The sample includes a FastAPI orders route, inventory and payment services, auth and SQLAlchemy models. Demo access defaults to disabled.
 
