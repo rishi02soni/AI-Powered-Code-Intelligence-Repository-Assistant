@@ -6,7 +6,7 @@ CodeAtlas indexes GitHub repositories and ZIP archives into a searchable, commit
 
 This route uses Docker with the Compose plugin and Python 3 for generating local credentials. From the project root, create a local configuration and start the stack.
 
-```bash
+```
 cp .env.example .env
 python3 - <<'PY'
 from pathlib import Path
