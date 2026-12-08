@@ -3,7 +3,7 @@
 CodeAtlas indexes GitHub repositories and ZIP archives into a searchable, commit-aware source catalog. It combines syntax-derived symbols and relationships with hybrid retrieval, then routes questions, reviews, and test requests through LangGraph workflows. Citations open the original file and line range from the indexed commit.
  
 ## Start with Docker Compose
-
+ 
 This route uses Docker with the Compose plugin and Python 3 for generating local credentials. From the project root, create a local configuration and start the stack.
  
 ```
